@@ -25,7 +25,7 @@ Ta GitHub Wiki je namenjena osvetlitvi različnih vidikov Puconcev, vključno z 
 6. **Nasveti za Obiskovalce:**
    - Praktični nasveti in informacije za obiskovalce, vključno s prevozom, nastanitvijo in drugimi koristnimi nasveti.
 
-Sodelovanje
+## Sodelovanje
 Vabimo vas, da sodelujete pri soustvarjanju. Če imate dodatne informacije, zanimive zgodbe ali fotografije Puconec, vas vabimo, da prispevate k obogatitvi vsebine. Skupaj lahko ustvarimo celovit vir informacij o Puconcih za vse, ki jih to mesto zanima.
 
 Dobrodošli v Puconcih!
